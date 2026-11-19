@@ -1,0 +1,1 @@
+dialogue_text(idd, idd_max, false, 0, 0);

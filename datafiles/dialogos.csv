@@ -1,0 +1,104 @@
+id;pers;text
+0;Sofá;Cansada? Acho que vou descansar um pouco.
+1;Sofá;Boa noite, Gerb. Espero que consiga dormir bem.
+2;Sofá;Nossa, que disposição! Acho que não preciso descansar agora.
+3;Caixas;Essas caixas estão cobertas de poeira... Tem alguma coisa ali dentro. *Olhar?*
+4;Caixas;Um calendário... e um monte de papéis. Melhor guardar o *Calendário Velho*.
+5;Caixas;Deixa pra depois.
+6;Quadro;Esse quadro está torto...
+7;Quadro;Será que sempre foi assim? *Verificar?*
+8;Quadro;Uma *Chave Extra*! O que será que ela abre?
+9;Quadro;Ah, deixa pra lá. É só um quadro torto.
+10;Escada;Tem um alçapão lá em cima.
+11;Alçapão;Trancado. Claro... Seria fácil demais se estivesse aberto.
+12;Porta;Uma porta trancada... E essa corrente é bem suspeita. Talvez eu devesse encontrar um jeito de entrar nesse quarto.
+13;Televisão;Uma TV de tubo... Parece estar funcionando.
+14;Televisão;Tem alguma coisa no rack. Uma agulha? *Pegar?*
+15;Televisão;Vou levar a *Agulha de Costura*. Pode ser útil.
+16;Televisão;Melhor guardar isso com cuidado. Não quero me espetar.
+17;Tapete;Que tapete bonito... Combina com o resto da casa.
+18;Tapete;Espera, tem alguns fios soltos aqui. *Puxar?*
+19;Tapete;Consegui pegar os *Fios Soltos*. Nunca se sabe quando isso pode ser útil.
+20;Tapete;Hmm... Melhor não mexer nisso agora.
+21;Sofá da Sala;Esse sofá é mais confortável que aquele onde eu durmo... Embora isso não seja muito difícil.
+22;Sofá da Sala;Mas tem algumas molas soltas... E algo escondido entre as almofadas. *Pegar?*
+23;Sofá da Sala;Um *Olho Verde de Vidro*... Por que alguém deixaria isso aqui?
+24;Sofá da Sala;Estranho... Melhor deixar isso aí. Não quero ficar mexendo nas coisas dos outros.
+25;Gerb;Uma *Gerbera*. É a única flor da casa que parece estar morrendo...
+26;Cortina;Não consigo reconhecer nada do que vejo lá fora...
+27;Balcão;Procurei nas gavetas, mas não encontrei nenhuma faca. Ainda bem que não estou procurando uma para me defender...
+28;Balcão;A louça foi lavada há pouco tempo.
+29;Fogão;Um fogão sujo... O forno, logo abaixo, está cheio de panelas.
+30;Geladeira;Tem algo vermelho no canto da geladeira... Acho melhor não descobrir o que é.
+31;Geladeira;Também tem um post-it aqui, mas a letra está quase ilegível. O que será que está escrito?
+32;Lyka;Oi! Você é nova aqui?
+33;Gerb;Oi! Sou sim. Meu nome é Giovanna, mas pode me chamar de Gerb.
+34;Lyka;Eu sou a Lyka! Tenho seis anos!
+35;Gerb;Prazer em conhecer você, Lyka.
+36;Lyka;Hoje eu vendi um monte de coisinhas! Foi muito legal!
+37;Gerb;Que bom! Você parece gostar bastante disso.
+38;Lyka;Gosto sim!! Ah, quer conhecer meu gatinho?
+39;Lyka;Esse é o Senhor Crepúsculo! Ele é meu melhor amigo!
+40;Gerb;Que bonitinho! Mas... ele está sem um olho?
+41;Lyka;Ééé... Eu perdi o olhinho dele... Já procurei em todo lugar!
+42;Lyka;*Você acha que consegue consertar ele?*
+43;Lyka;Sério?! Obrigada!! Eu vou esperar!
+44;Lyka;Tudo bem! Talvez outra hora, né?
+45;Gerb;Prontinho! O Senhor Crepúsculo está novinho em folha.
+46;Lyka;AAAAAAAA!! O OLHINHO DELE!!
+47;Lyka;ELE TÁ INTEIRINHO DE NOVO!!
+48;Gerb;Hehe, fico feliz que tenha gostado.
+49;Lyka;Obrigada, Gerb!! Vou mostrar pra todo mundo!
+50;Lyka;Vem, Senhor Crepúsculo! Temos muita gente pra visitar!!
+51;Gerb;Acho que ela ficou feliz...
+52;Lyka;Oiii, Gerb!!
+53;Lyka;Você já conseguiu encontrar as coisinhas pra consertar o Senhor Crepúsculo?
+54;Lyka;Não tem problema se ainda não conseguiu! Eu posso esperar!
+55;Lyka;Só não esquece dele, tá?
+56;Benjamin;Ah... Oi.
+57;Gerb;Oi! Meu nome é Giovanna, mas pode me chamar de Gerb.
+58;Benjamin;Benjamin... Prazer.
+59;Gerb;Você parece meio desconfortável. Está tudo bem?
+60;Benjamin;É que aquele guarda me incomoda bastante...
+61;Gerb;O que aconteceu?
+62;Benjamin;Ele fuma toda quarta e sábado. A casa inteira fica com aquele cheiro horrível!
+63;Benjamin;Eu queria que ele parasse de fumar aqui...
+64;Gerb;E tem alguma coisa que eu possa fazer?
+65;Benjamin;Talvez você pudesse pegar o pacote de cigarros dele...
+66;Benjamin;Ele costuma ficar distraído quando conversa com a Lyka.
+67;Gerb;Acho que posso tentar pegar o pacote de cigarros dele. *Ajudar?*
+68;Benjamin;Sério? Obrigado... Só toma cuidado, por favor.
+69;Gerb;Desculpa, Benjamin. Acho melhor não me envolver nisso agora.
+70;Benjamin;Ah... Tudo bem. Não precisa se preocupar.
+71;Benjamin;Desculpa por ter pedido.
+72;Benjamin;Oi, Gerb! Você conseguiu pegar os cigarros?
+73;Benjamin;Ainda não? Tudo bem... Eu posso esperar.
+74;Benjamin;Só toma cuidado com aquele guarda, tá?
+75;Gerb;Consegui! Peguei o pacote de cigarros.
+76;Benjamin;Sério?! Muito obrigado, Gerb!
+77;Benjamin;Talvez agora ele fique longe daqui por um tempo...
+78;Gerb;Espero que você consiga descansar um pouco.
+79;Benjamin;Ah... Espera. Quero te entregar uma coisa.
+80;Benjamin;É meu celular antigo. Ele está bem danificado.
+81;Benjamin;Não consigo fazer ligações com ele... Nem chamar a polícia.
+82;Benjamin;Mas ainda tem algumas mensagens salvas.
+83;Gerb;Mensagens?
+84;Benjamin;De algumas pessoas que me procuravam...
+85;Benjamin;Não quero mais ficar com isso.
+86;Gerb;Tudo bem. Vou guardar com cuidado.
+87;Gerb;Recebeu um *Celular Danificado*.
+88;Benjamin;Obrigado por me ajudar, Gerb.
+89;Guarda;Argh... Mais um dia tendo que aguentar esse lugar.
+90;Guarda;Ei! Não fique andando por aí sem motivo. Tenho mais o que fazer.
+91;Guarda;Essas crianças fazem barulho demais. Não existe um minuto de paz?
+92;Guarda;Minhas costas estão acabadas... E ainda me colocam pra trabalhar.
+93;Guarda;Que calor infernal... Quem foi o idiota que construiu essa casa?
+94;Guarda;Não encosta nas minhas coisas! Eu sei muito bem onde deixei tudo.
+95;Guarda;Hmpf... Antigamente as coisas eram melhores. Ou talvez eu só esteja ficando velho.
+96;Guarda;Ei, menina! Vem cá um instante.
+97;Lyka;Olha! O Senhor Crepúsculo está novinho em folha!
+98;Guarda;Hã? Deixe eu ver isso... Ora, ficou até bonitinho.
+99;Lyka;Eu falei que ele era especial!
+100;Guarda;Tá, tá... Não precisa ficar gritando no meu ouvido.
+101;Lyka;Você gostou dele, né?
+102;Guarda;Eu não disse isso! Agora vai brincar e me deixa em paz...
