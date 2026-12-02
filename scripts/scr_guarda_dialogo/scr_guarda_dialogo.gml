@@ -4,15 +4,19 @@ function scr_guarda_dialogo() {
     #region VERIFICAR INVENTARIO
 
     var _tem_cigarro = false;
+    var _player = instance_find(obj_player, 0);
 
-    for (var i = 0; i < array_length(obj_player.inventario); i++) {
-        if (obj_player.inventario[i] == "Cigarro") {
-            _tem_cigarro = true;
-            break;
+    if (_player != noone) {
+        for (var i = 0; i < array_length(_player.inventario); i++) {
+            if (_player.inventario[i] == "Carteira de Cigarro") {
+                _tem_cigarro = true;
+                break;
+            }
         }
     }
 
     #endregion
+
 
     #region DIALOGO ESPECIAL
 
@@ -24,6 +28,7 @@ function scr_guarda_dialogo() {
     }
 
     #endregion
+
 
     #region FALAS NORMAIS
 

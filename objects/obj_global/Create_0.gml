@@ -73,10 +73,9 @@ if (arq != -1) {
     file_text_close(arq);
 }
 
-
-
 global.haskey1 = false;
 global.haskey2 = false;
+global.abriuporao = false;
 
 global.stun = false;
 
@@ -98,3 +97,14 @@ global.daycount = 0;
 global.day_text = "";
 
 global.Gato_lyka = "rasgado"
+global.Missao_Benjamin = "";
+global.Missao_Lyka = "";
+global.salvou_dia_lyka = false;
+global.Diamlyka = 0;
+global.salvou_dia = false;
+
+fade_lyka = false;
+lyka_fim = false
+global._tem_cigarro = false;
+global.Missao_Celina = "";
+global.talkCelina= false;

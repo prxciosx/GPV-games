@@ -10,3 +10,7 @@ image_speed = 0;
 image_xscale = 1;
 
 #endregion
+
+has_iten = false;
+scan = false;
+iten = "Carteira de Cigarro";

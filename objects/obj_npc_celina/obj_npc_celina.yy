@@ -1,16 +1,16 @@
 {
   "$GMObject":"",
-  "%Name":"obj_caixa",
+  "%Name":"obj_npc_celina",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_caixa",
+  "name":"obj_npc_celina",
   "overriddenProperties":[],
   "parent":{
-    "name":"Hud",
-    "path":"folders/Objetos/Hud.yy",
+    "name":"Npcs - Missão",
+    "path":"folders/Objetos/Npcs - Missão.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_celina_lavando",
+    "path":"sprites/spr_celina_lavando/spr_celina_lavando.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

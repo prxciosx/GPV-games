@@ -20,4 +20,6 @@ Fio_pos = 0;
 Gato = false;
 Gato_pos = 0;
 
-depth = -1000	
+depth = -1000
+
+salaa = undefined;

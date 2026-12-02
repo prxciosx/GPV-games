@@ -95,10 +95,39 @@ id;pers;text
 93;Guarda;Que calor infernal... Quem foi o idiota que construiu essa casa?
 94;Guarda;Não encosta nas minhas coisas! Eu sei muito bem onde deixei tudo.
 95;Guarda;Hmpf... Antigamente as coisas eram melhores. Ou talvez eu só esteja ficando velho.
-96;Guarda;Ei, menina! Vem cá um instante.
-97;Lyka;Olha! O Senhor Crepúsculo está novinho em folha!
-98;Guarda;Hã? Deixe eu ver isso... Ora, ficou até bonitinho.
-99;Lyka;Eu falei que ele era especial!
-100;Guarda;Tá, tá... Não precisa ficar gritando no meu ouvido.
-101;Lyka;Você gostou dele, né?
-102;Guarda;Eu não disse isso! Agora vai brincar e me deixa em paz...
+96;Guarda;Nossa, essa menina não para de falar...
+97;Guarda;Pelo menos ela parece estar se divertindo.
+98;Lyka;Olha, senhor! Meu gatinho está novinho!
+99;Guarda;Ficou bem melhor mesmo.
+100;Lyka;Obrigada por me ajudar!
+101;Guarda;Hehe, não foi nada.
+102;Gerb;A carteira de cigarro dele caiu no chão... Será que consigo pegar sem ele perceber?
+103;Gerb;Pego a *Carteira de Cigarro* do chão antes que ele perceba.
+104;Gerb;Melhor não arriscar agora.
+105;Celina;Você está aqui há alguns dias, não é?
+106;Gerb;Estou. Aconteceu alguma coisa?
+107;Celina;Não exatamente. Só estava pensando em quantas pessoas já passaram por esta casa.
+108;Gerb;Você conhece todas elas?
+109;Celina;Algumas. Outras... prefiro não lembrar.
+110;Celina;É estranho conviver com tantos rostos e nunca saber o que realmente aconteceu com eles.
+111;Gerb;Você não precisa me contar nada.
+112;Celina;Talvez não. Mas também não é fácil guardar tudo isso sozinha.
+113;Celina;Eu queria ter alguém em quem pudesse ter certeza de que posso confiar.
+114;Gerb;E como eu poderia provar isso?
+115;Celina;Não sei. Acho que palavras não seriam suficientes.
+116;Celina;Pensou no que conversamos?
+117;Gerb;Pensei.
+118;Celina;Eu não espero que você resolva os problemas desta casa. Só queria saber que ainda existe alguém capaz de fazer a coisa certa.
+119;Gerb;Você acha que eu posso ser essa pessoa?
+120;Celina;Ainda não sei.
+121;Celina;Confiança não aparece de uma hora para outra. Ela é construída, principalmente quando ninguém está olhando.
+122;Gerb;Vou tentar mostrar isso.
+123;Celina;Espero que sim. . .                     Você Recebe *Chave do sotão*
+124;Celina;Você voltou.
+125;Gerb;Achei que talvez quisesse conversar.
+126;Celina;Queria. Mas ainda não tenho muito o que dizer.
+127;Gerb;Ainda não confia em mim?
+128;Celina;Não é tão simples assim, Gerb.
+129;Celina;Eu preciso saber que posso contar com você antes de colocar certas coisas nas suas mãos.
+130;Gerb;Estou tentando fazer isso.
+131;Celina;Eu sei. Só não desista tão cedo

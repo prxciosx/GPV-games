@@ -8,3 +8,5 @@ idd_escolha1 = 15;
 idd_escolha2 = 16;
 
 iten = "Agulha de Costura"
+has_iten = false;
+scan = false;

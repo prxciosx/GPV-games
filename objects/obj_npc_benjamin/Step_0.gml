@@ -1,3 +1,4 @@
+var _player = instance_find(obj_player, 0);
 if (global.day == 0 or global.day == 4){
 
 	switch (global.Missao_Benjamin){
@@ -39,9 +40,20 @@ if (global.day == 0 or global.day == 4){
 			}
 
 			if (encontrou){
-				global.Missao_Benjamin = "concluida";
+				if (global.inte && global.id_max == idd_max && global.id >= idd_max){
+					global.Missao_Benjamin = "concluida";
+					for (var _i = 0; _i < array_length(_player.inventario); _i++) {
+				        if (_player.inventario[_i] == iten) {
+				            has_iten = true;
+				            break;
+				        }
+				    }
 
-				array_push(obj_player.inventario, iten);
+				    // Adiciona somente se não existir
+				    if (!has_iten) {
+				        array_push(_player.inventario, iten);
+				    }
+				}
 			}
 			else{
 				idd = 72;
@@ -72,7 +84,7 @@ if (global.day == 0 or global.day == 4){
 			idd_escolha2 = 0;
 
 			dialogue_text(idd, idd_max, escolha, idd_escolha1, idd_escolha2, idd_dialogo_escolha);
-
-		break;
-	}
+			global.Missao_Benjamin = "concluida"
+		break
+}
 }

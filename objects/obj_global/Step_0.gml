@@ -121,37 +121,77 @@ switch (global.day) {
         day_text = "Terça";
         instance_destroy(obj_npc_lyka);
         instance_destroy(obj_npc_benjamin);
+		if (room == Sala){
+			if (!instance_exists(obj_npc_celina)) {
+	            instance_create_depth(
+	                3232,
+	                1056,
+	                0,
+	                obj_npc_celina
+	            );
+	        }
+		}
     break;
 
     case 3: // Quarta
         day_text = "Quarta";
         instance_destroy(obj_npc_benjamin);
-
+		
         if (room == Sala) {
+			if (!instance_exists(obj_npc_celina)) {
+            instance_create_depth(
+                3232,
+                1056,
+                0,
+                obj_npc_celina
+            );
+        }
             if (!instance_exists(obj_npc_lyka)) {
                 instance_create_depth(1696, 1056, 0, obj_npc_lyka);
             } else {
                 var lyka = instance_find(obj_npc_lyka, 0);
-                lyka.x = 1696;
-                lyka.y = 1056;
+				var guarda = instance_find(obj_npc_guarda, 0);
+                if (global.Gato_lyka == "Concertado" && ((global.inte && global.id >= global.id_max-1) or (lyka_fim))){
+					if (!fade_lyka){
+						fadein_fadeout();
+						fade_lyka = true;
+					}
+					lyka_fim = true
+					if (global.day == global.Diamlyka){
+						guarda.x = 3392;
+						guarda.y = 1216;
+					}
+					lyka.x = 3168;
+					lyka.y = 1184;
+				} else{
+					lyka.x = 1696;
+					lyka.y = 1056;
+				}
             }
         }
     break;
 
     case 4: // Quinta
-        day_text = "Quinta";
-        instance_destroy(obj_npc_lyka);
+    day_text = "Quinta";
+    instance_destroy(obj_npc_lyka);
 
-        if (room == Porao && global.abriuporao) {
-            if (!instance_exists(obj_npc_benjamin)) {
-                instance_create_depth(160, 1280, 0, obj_npc_benjamin);
-            } else {
-                var benjamin = instance_find(obj_npc_benjamin, 0);
-                benjamin.x = 160;
-                benjamin.y = 1280;
-            }
+    if (room == Porao && global.abriuporao) {
+
+        var benjamin = instance_find(obj_npc_benjamin, 0);
+
+        if (benjamin == noone) {
+            var novo_benjamin = instance_create_depth(
+                160, 1280, 0, obj_npc_benjamin
+            );
+
+           
         }
-    break;
+        else {
+            benjamin.x = 160;
+            benjamin.y = 1280;
+        }
+    }
+break;
 
     case 5: // Sexta
         day_text = "Sexta";
@@ -162,8 +202,23 @@ switch (global.day) {
                 instance_create_depth(2112, 1248, 0, obj_npc_lyka);
             } else {
                 var lyka = instance_find(obj_npc_lyka, 0);
-                lyka.x = 2112;
-                lyka.y = 1248;
+				var guarda = instance_find(obj_npc_guarda, 0);
+				if (global.Gato_lyka == "Concertado"){
+					if (!fade_lyka){
+						fadein_fadeout();
+						fade_lyka = true;
+					}
+					lyka_fim = true
+					if (global.day == global.Diamlyka){
+						guarda.x = 3392;
+						guarda.y = 1216;
+					}
+					lyka.x = 3168;
+					lyka.y = 1184;
+				} else{
+					lyka.x = 2112;
+					lyka.y = 1248;
+				}
             }
         }
     break;
@@ -177,8 +232,23 @@ switch (global.day) {
                 instance_create_depth(3776, 1088, 0, obj_npc_lyka);
             } else {
                 var lyka = instance_find(obj_npc_lyka, 0);
-                lyka.x = 3776;
-                lyka.y = 1088;
+				var guarda = instance_find(obj_npc_guarda, 0);
+                if (global.Gato_lyka == "Concertado"){
+					if (!fade_lyka){
+						fadein_fadeout();
+						fade_lyka = true;
+					}
+					lyka_fim = true
+					if (global.day == global.Diamlyka){
+						guarda.x = 3392;
+						guarda.y = 1216;
+					}
+					lyka.x = 3168;
+					lyka.y = 1184;
+				} else{
+					lyka.x = 3776;
+					lyka.y = 1088;
+				}
             }
         }
     break;

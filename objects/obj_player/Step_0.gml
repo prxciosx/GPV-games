@@ -63,9 +63,9 @@ if (keyboard_check(ord("O"))){
 	if (Olho && Fio && Agulha && Gato){
 		itens_ok = true
 		
-		array_delete(inventario, Olho_pos, 1); 
-		array_delete(inventario, Fio_pos, 1); 
-		array_delete(inventario, Agulha_pos, 1); 
+		inventario[Olho_pos] = "";
+		inventario[Fio_pos] = ""; 
+		inventario[Agulha_pos] = "";
 		inventario[Gato_pos] = "Senhor Meia Noite - Consertado"
 		
 	}else{
@@ -92,3 +92,5 @@ if (keyboard_check(ord("O"))){
 	}
 	}
 }
+
+show_debug_message(inventario)

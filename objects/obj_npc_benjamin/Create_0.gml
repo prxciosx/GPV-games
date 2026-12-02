@@ -1,4 +1,4 @@
-idd = 56;
+dd = 56;
 idd_max = 69;
 idd_dialogo_escolha = 68;
 
@@ -9,5 +9,9 @@ idd_escolha2 = 69;
 
 missao = false;
 
-iten = "Telefone Quebrado";
-itens_missao = "Carteira de Cigarros";
+iten = "Celular Danificado";
+itens_missao = "Carteira de Cigarro";
+
+has_iten = false
+
+depth = -1

@@ -1,4 +1,4 @@
-s = 0;
+s = 1	;
 can_pass = true;
 key = global.haskey2;
 

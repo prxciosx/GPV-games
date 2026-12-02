@@ -8,3 +8,6 @@ idd_escolha1 = 23;
 idd_escolha2 = 24;
 
 iten = "Olho Verde"
+
+has_iten = false;
+scan = false;

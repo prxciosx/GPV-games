@@ -8,3 +8,5 @@ idd_escolha1 = 19;
 idd_escolha2 = 20;
 
 iten = "Fios Soltos"
+has_iten = false;
+scan = false;

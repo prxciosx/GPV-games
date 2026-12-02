@@ -1,5 +1,4 @@
-key = global.haskey1;
-
+event_perform(ev_create, 0);
 if (key) {
     if (place_meeting(x, y, obj_player)
     && keyboard_check_pressed(ord("X"))
