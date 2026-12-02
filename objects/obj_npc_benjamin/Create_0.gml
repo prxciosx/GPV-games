@@ -14,4 +14,4 @@ itens_missao = "Carteira de Cigarro";
 
 has_iten = false
 
-depth = -1
+depth = -2

@@ -14,3 +14,5 @@ image_xscale = 1;
 has_iten = false;
 scan = false;
 iten = "Carteira de Cigarro";
+
+depth = -2;
