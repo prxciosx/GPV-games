@@ -1,16 +1,16 @@
 {
   "$GMObject":"",
-  "%Name":"obj_Janela",
+  "%Name":"obj_caixa_sotao",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_Janela",
+  "name":"obj_caixa_sotao",
   "overriddenProperties":[],
   "parent":{
-    "name":"Sala",
-    "path":"folders/Objetos/Interação/Sala.yy",
+    "name":"Sotao",
+    "path":"folders/Objetos/Interação/Sotao.yy",
   },
   "parentObjectId":null,
   "persistent":false,

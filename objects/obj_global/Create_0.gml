@@ -108,3 +108,6 @@ lyka_fim = false
 global._tem_cigarro = false;
 global.Missao_Celina = "";
 global.talkCelina= false;
+
+global.documento_aberto = false;
+global.documento_sprite = -1;

@@ -1,5 +1,5 @@
 var _player = instance_find(obj_player, 0);
-if (global.day == 0 or global.day == 4){
+if (global.day == 2 or global.day == 3 or global.day == 7){
 
 	switch (global.Missao_Benjamin){
 
@@ -28,14 +28,16 @@ if (global.day == 0 or global.day == 4){
 		case "aceita":
 
 			var encontrou = false;
+			
+			if ( global.id_max == idd_max){
+				for (var i = 0; i < array_length(obj_player.inventario); i++) {
+					var item_atual = obj_player.inventario[i];
 
-			for (var i = 0; i < array_length(obj_player.inventario); i++) {
-				var item_atual = obj_player.inventario[i];
-
-				if (item_atual == itens_missao){
-					array_delete(obj_player.inventario, i, 1);
-					encontrou = true;
-					break;
+					if (item_atual == itens_missao){
+						array_delete(obj_player.inventario, i, 1);
+						encontrou = true;
+						break;
+					}
 				}
 			}
 

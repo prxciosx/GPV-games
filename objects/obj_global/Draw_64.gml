@@ -261,3 +261,17 @@ else {
     // Se não existe diálogo ativo, desativa a caixa
     caixa = false;
 }
+
+if (global.documento_aberto) {
+
+    var _largura = sprite_get_width(global.documento_sprite);
+    var _altura = sprite_get_height(global.documento_sprite);
+
+    draw_sprite(
+        global.documento_sprite,
+        0,
+        (display_get_gui_width() - _largura) / 2,
+        (display_get_gui_height() - _altura) / 2
+    );
+
+}
