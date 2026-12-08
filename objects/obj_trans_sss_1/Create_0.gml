@@ -1,4 +1,4 @@
-s = 1	;
+s = Sala;
 can_pass = true;
 key = global.haskey2;
 

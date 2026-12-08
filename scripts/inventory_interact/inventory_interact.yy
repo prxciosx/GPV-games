@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"Spend_day",
+  "%Name":"inventory_interact",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Spend_day",
+  "name":"inventory_interact",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

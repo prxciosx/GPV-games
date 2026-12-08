@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Fundos",
-    "path":"folders/Sprites/Fundos.yy",
+    "name":"fundos",
+    "path":"folders/Sprites/fundos.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

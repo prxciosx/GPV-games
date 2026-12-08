@@ -1,5 +1,12 @@
+
 var _player = instance_find(obj_player, 0);
-var _concertou = false;;
+
+if (_player == noone) exit;
+
+var _concertou = false;
+
+
+// Só permite conversar nos dias configurados
 if ((global.day == 3) or (global.day >= 5 and global.day < 7)) {
 
     #region DIALOGO
@@ -8,8 +15,11 @@ if ((global.day == 3) or (global.day >= 5 and global.day < 7)) {
 
         switch (global.Gato_lyka) {
 
-            // PRIMEIRA CONVERSA: entrega do brinquedo rasgado
+
+            // PRIMEIRA CONVERSA: ENTREGA DO BRINQUEDO RASGADO
+
             case "rasgado":
+
                 dialogue_text(
                     idd,
                     idd_max,
@@ -19,75 +29,104 @@ if ((global.day == 3) or (global.day >= 5 and global.day < 7)) {
                     idd_dialogo_escolha
                 );
 
-                if (global.id_dialogo_escolha == idd_dialogo_escolha && global.escolheu) {
-                    for (var _i = 0; _i < array_length(_player.inventario); _i++) {
+                if (
+                    global.inte
+                    && global.id_dialogo_escolha == idd_dialogo_escolha
+                    && global.escolheu
+                ) {
 
-				        if (_player.inventario[_i] == iten) {
-				            has_iten = true;
-				            break;
-				        }
-				    }
+                    var _tem_item = false;
 
-				    // Adiciona somente se não existir
-				    if (!has_iten) {
-				        array_push(_player.inventario, iten);
-				    }
+                    for (var i = 0; i < array_length(_player.inventario); i++) {
+
+                        if (_player.inventario[i] == iten) {
+                            _tem_item = true;
+                            break;
+                        }
+
+                    }
+
+                    if (!_tem_item) {
+                        array_push(_player.inventario, iten);
+                    }
+
                     global.Gato_lyka = "";
+
                 }
 
             break;
 
 
-            // AGUARDANDO O ITEM PARA CONSERTAR
+            // AGUARDANDO O JOGADOR CONSERTAR O BRINQUEDO
+
             case "":
-                if (!missao) {
 
-                    for (var i = 0; i < array_length(obj_player.inventario); i++) {
+                // Procurar o brinquedo consertado no inventário
 
-                        if (obj_player.inventario[i] == itens_missao) {
+                for (var i = 0; i < array_length(_player.inventario); i++) {
 
-                            array_delete(obj_player.inventario, i, 1);
+                    if (_player.inventario[i] == "Senhor Meia Noite - Consertado") {
 
-                            global.Gato_lyka = "Concertado";
+                        // GUARDAR A POSIÇÃO REAL DO ITEM
+                        pos_gato = i;
 
-                            break;
-                        }
+                        _concertou = true;
+                        break;
+
                     }
+
                 }
 
-                if (missao) {
-                    idd = 45;
-                    idd_max = 51;
-                }
-                else {
-                    idd = 52;
-                    idd_max = 55;
+                // Confirmar o conserto
+
+                if (_concertou) {
+
+                    global.Gato_lyka = "Concertado";
+
+                    if (!global.salvou_dia) {
+
+                        global.Diamlyka = global.day;
+                        global.salvou_dia = true;
+
+                    }
+
                 }
 
-				escolha = false;
-                idd_dialogo_escolha = 0;
-                idd_escolha1 = 0;
-                idd_escolha2 = 0;
+                // Diálogos enquanto aguarda
 
-                dialogue_text(
-                    idd,
-                    idd_max,
-                    escolha,
-                    idd_escolha1,
-                    idd_escolha2,
-                    idd_dialogo_escolha
-                );
-                
+                if (!_concertou) {
+
+                    if (missao) {
+                        idd = 45;
+                        idd_max = 51;
+                    }
+                    else {
+                        idd = 52;
+                        idd_max = 55;
+                    }
+
+                    escolha = false;
+                    idd_dialogo_escolha = 0;
+                    idd_escolha1 = 0;
+                    idd_escolha2 = 0;
+
+                    dialogue_text(
+                        idd,
+                        idd_max,
+                        escolha,
+                        idd_escolha1,
+                        idd_escolha2,
+                        idd_dialogo_escolha
+                    );
+
+                }
 
             break;
 
 
             // BRINQUEDO CONSERTADO: PRÓXIMA CONVERSA
+
             case "Concertado":
-				if (!global.salvou_dia){
-					global.Diamlyka = global.day;
-					global.salvou_dia = true;
-				}
 
                 idd = 45;
                 idd_max = 51;
@@ -97,32 +136,53 @@ if ((global.day == 3) or (global.day >= 5 and global.day < 7)) {
                 idd_escolha1 = 0;
                 idd_escolha2 = 0;
 
-				if (!missao){
-	                dialogue_text(
-	                    idd,
-	                    idd_max,
-	                    escolha,
-	                    idd_escolha1,
-						idd_escolha2,
-						idd_dialogo_escolha
-					);
-				}
-				_concertou = true;
-                // Conclui depois que o diálogo terminar
-                if (global.inte && global.id_max == idd_max && global.id >= idd_max-1 && _concertou) {
-                    for (var _i = 0; _i < array_length(_player.inventario); _i++) {
+                if (!missao) {
 
-				        if (_player.inventario[_i] == itens_missao) {
-				           _player.inventario[_i] = "";
-				        }
-				    }
-					missao = true;
-					global.Missao_Lyka = "concluida";
+                    dialogue_text(
+                        idd,
+                        idd_max,
+                        escolha,
+                        idd_escolha1,
+                        idd_escolha2,
+                        idd_dialogo_escolha
+                    );
+
+                }
+
+                // CONCLUIR A MISSÃO APÓS O DIÁLOGO
+
+                if (
+                    !missao
+                    && global.inte
+                    && global.id_max == idd_max
+                    && global.id >= idd_max - 1
+                ) {
+
+                    // Procurar novamente o brinquedo pelo NOME
+                    // para não depender de uma posição antiga.
+
+                    for (var i = 0; i < array_length(_player.inventario); i++) {
+
+                        if (_player.inventario[i] == "Senhor Meia Noite - Consertado") {
+
+                            _player.inventario[i] = "";
+                            break;
+
+                        }
+
+                    }
+
+                    missao = true;
+                    global.Missao_Lyka = "concluida";
+
                 }
 
             break;
+
         }
+
     }
 
     #endregion
+
 }

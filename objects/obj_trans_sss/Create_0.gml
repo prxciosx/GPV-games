@@ -1,4 +1,4 @@
-s = 2;
+s = Sotao;
 can_pass = true;
 key = global.haskey2;
 

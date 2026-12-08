@@ -1,4 +1,4 @@
-s = 0;
+s = Porao;
 can_pass = true;
 key = global.haskey1;
 

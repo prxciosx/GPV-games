@@ -92,7 +92,6 @@ global.id_dialogo_escolha = noone;
 paragrafo = 20;
 
 global.day = 1;
-global.actionday = 0;
 global.daycount = 0;
 global.day_text = "";
 
@@ -111,3 +110,8 @@ global.talkCelina= false;
 
 global.documento_aberto = false;
 global.documento_sprite = -1;
+global.jornal_sab = false;
+
+global.final_bom = false;
+global.final_bom_dia = 0;
+Setou_dia = false;

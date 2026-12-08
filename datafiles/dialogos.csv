@@ -101,8 +101,8 @@ id;pers;text
 99;Guarda;Ficou bem melhor mesmo.
 100;Lyka;Obrigada por me ajudar!
 101;Guarda;Hehe, não foi nada.
-102;Gerb;A carteira de cigarro dele caiu no chão... Será que consigo pegar sem ele perceber?
-103;Gerb;Pego a *Carteira de Cigarro* do chão antes que ele perceba.
+102;Gerb;A um cigarro dele caiu no chão... Será que consigo pegar sem ele perceber?
+103;Gerb;Pego a *Cigarro* do chão antes que ele perceba.
 104;Gerb;Melhor não arriscar agora.
 105;Celina;Você está aqui há alguns dias, não é?
 106;Gerb;Estou. Aconteceu alguma coisa?
@@ -168,3 +168,67 @@ id;pers;text
 166;Gerb;Eu não quero esquecer o que aconteceu com você.
 167;Gerb;Se esses documentos ainda estão aqui, talvez existam outros.
 168;Gerb;Preciso descobrir quem está por trás disso.
+169;???;Você demorou de mais.
+170;???;Giovanna Galhardo Gonzagues, ou *“Gerb”*, teve outro destino.
+171;Jornal;Boa noite. Começamos esta edição com informações sobre a região e os acontecimentos desta semana.
+172;Jornal;Moradores relataram movimentações suspeitas nas proximidades de uma propriedade afastada da área urbana.
+173;Jornal;A região fica próxima a uma estrada pouco movimentada, conhecida por suas antigas propriedades rurais.
+174;Jornal;Segundo informações recebidas pela nossa equipe, a área já foi alvo de denúncias anteriores.
+175;Jornal;As autoridades ainda não divulgaram detalhes sobre a investigação.
+176;Jornal;Nossa equipe tentou contato com os responsáveis pela propriedade, mas não obteve resposta.
+177;Gerb;...
+178;Gerb;Espera. Eu conheço esse lugar.
+179;Gerb;Essa estrada... Foi por onde passamos quando me trouxeram para cá.
+180;Gerb;Então é aqui que eu estou...
+181;Gerb;Preciso lembrar disso.
+182;Gerb;Derek...?
+183;Derek;Alô?
+184;Derek;Quem está falando?
+185;Gerb;Sou eu. Giovanna.
+186;Derek;...
+187;Derek;Giovanna?
+188;Derek;Que número é esse? Onde você está?
+189;Gerb;Eu não tenho muito tempo para explicar.
+190;Gerb;Eu fui levada para uma casa. Estou presa aqui há algum tempo.
+191;Derek;O quê...? Como assim?
+192;Gerb;Eu não consigo sair. Tem outras pessoas aqui também.
+193;Derek;Giovanna, escuta. Você está em perigo?
+194;Gerb;Estou. Eu preciso que você chame a polícia.
+195;Derek;Me diz onde você está. Eu vou te buscar.
+196;Gerb;Eu sei onde fica. Assisti ao jornal no sábado. Reconheci a estrada que mencionaram.
+197;Gerb;É uma propriedade afastada, perto daquela estrada. Eu consigo te explicar o caminho.
+198;Derek;Entendi. Vou passar tudo para a polícia agora.
+199;Derek;Não desliga ainda. Vou fazer o que puder para encontrar você.
+200;Gerb;Derek...
+201;Gerb;Obrigada por acreditar em mim.
+202;Derek;Eu vou encontrar você, Giovanna. Prometo.
+203;Gerb;Derek...
+204;Gerb;Eu preciso ligar para ele.
+205;Gerb;Mas... como eu vou explicar onde estou?
+206;Gerb;Eu nem sei onde fica essa casa.
+207;Gerb;Não posso usar isso agora.
+208;Gerb;Preciso descobrir alguma coisa sobre este lugar antes de ligar.
+209;Gerb;Eu consegui... O Derek vai chamar a polícia.
+210;Gerb;Agora só preciso esperar.
+211;Gerb;Acho que... preciso descansar.
+212;Sofá;Depois de tudo isso, finalmente posso dormir.
+213;Derek;A polícia já foi avisada. Eles vão investigar a propriedade.
+214;Gerb;Obrigada, Derek.
+215;Gerb;Eu consegui...
+216;Gerb;Nós conseguimos.
+217;Narrador;Derek acionou a polícia, que começou a investigar o caso.
+218;Narrador;Você salvou todos.
+219;Narrador;Você voltou a viver com sua família.
+220;Narrador;Celina também.
+221;Narrador;Na verdade, você passou a vê-la todos os sábados.
+222;Narrador;A Rede Um Grito Pela Vida está acolhendo e ajudando vocês a retomarem suas vidas.
+223;Narrador;Você conseguiu manter contato com algumas das outras pessoas.
+224;Narrador;Benjamin e Lyka foram adotados pela mesma família na Finlândia.
+225;Narrador;Eles estão vivendo bem e recebem acompanhamento por meio da rede Thalita Kum.
+226;Narrador;Você se sente feliz sabendo que tudo está um pouco melhor agora.
+227;Créditos;Gérbera
+228;Créditos;Desenvolvido como projeto de conclusão e conscientização.
+229;Créditos;Instituto Federal Catarinense.
+230;Créditos;Rede Um Grito Pela Vida.
+231;Créditos;Thalita Kum.
+232;Créditos;Agradecemos a todos que contribuíram para este projeto.

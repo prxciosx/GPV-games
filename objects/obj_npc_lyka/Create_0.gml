@@ -27,4 +27,6 @@ dialogo_final_iniciado = false;
 has_iten = false
 scan = false;
 
+pos_gato = 0;
+
 depth = -2

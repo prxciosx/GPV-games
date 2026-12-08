@@ -1,5 +1,5 @@
 var _player = instance_find(obj_player, 0);
-if (global.day == 2 or global.day == 3 or global.day == 7){
+if (global.day == 4 or global.day == 7){
 
 	switch (global.Missao_Benjamin){
 

@@ -1,16 +1,15 @@
 {
   "$GMObject":"",
-  "%Name":"obj_TV",
+  "%Name":"obj_exit",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_TV",
+  "name":"obj_exit",
   "overriddenProperties":[],
   "parent":{
-    "name":"Sala",
-    "path":"folders/Objetos/Interação/Sala.yy",
+    "name":"Menu",
+    "path":"folders/Objetos/Interação/Menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,
